@@ -1,0 +1,13 @@
+# Optional: a throwaway MySQL for local runs. The backend defaults match these settings (root / root, database order_audit).
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: order_audit
+    ports:
+      - "3306:3306"
+    volumes:
+      - dbdata:/var/lib/mysql
+volumes:
+  dbdata:

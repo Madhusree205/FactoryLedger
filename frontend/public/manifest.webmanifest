@@ -1,0 +1,9 @@
+{
+  "name": "FactoryLedger",
+  "short_name": "FactoryLedger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f1",
+  "theme_color": "#e0a100",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
